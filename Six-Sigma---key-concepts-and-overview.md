@@ -9,3 +9,6 @@ Key concepts
 * The sigma level is an important concept - ((number of opportunities - number of defects)/ number of opportunities) *100
 * Sigma levels can be calculated for an overall process and/or sub-processes
 
+The purpose of this github repo is for me to understand the various statistical techniques that tend to be employed in the context of a Six Sigma project, what situations they are relevant in and also how I best code them in Python.
+The purpose of this github page is not to document all the relevant stages of a project such as as is process mapping, voice of the customer etc. A successful six sigma project will have a range of compoments and the data and statistical analysis is one component.
+
