@@ -1,6 +1,9 @@
-Welcome to the Six_Sigma_Statistics wiki!
+## Purpose of wiki & code files
 
-Key concepts
+* The purpose of this github repo is for me to understand the various statistical techniques that tend to be employed in the context of a Six Sigma project, what situations they are relevant in and also how I best code them in Python.
+* The purpose of this github page is not to document all the relevant stages of a project such as as is process mapping, voice of the customer etc. A successful six sigma project will have a range of compoments and the data and statistical analysis is one component.
+
+## Key concepts
 
 * The overarching premise in Six Sigma is that variations in a process lead to opportunities for error. Errors lead to defects and dissatisfied customers - both are costly.
 * Applying six sigmas is about implementing stategies that rest on metrics and measurement and not intuition.
@@ -8,7 +11,5 @@ Key concepts
 * Achieving this level of perfection is an ongoing goal and requires continuous improvement.
 * The sigma level is an important concept - ((number of opportunities - number of defects)/ number of opportunities) *100
 * Sigma levels can be calculated for an overall process and/or sub-processes
-
-The purpose of this github repo is for me to understand the various statistical techniques that tend to be employed in the context of a Six Sigma project, what situations they are relevant in and also how I best code them in Python.
-The purpose of this github page is not to document all the relevant stages of a project such as as is process mapping, voice of the customer etc. A successful six sigma project will have a range of compoments and the data and statistical analysis is one component.
-
+* There are 5 phases in a Six Sigma project improving a process that already exists: Define, Measure, Analyse, Improve, Control (DMAIC)
+* There are 6 phases in a new process: Define, Measure, Analyse, Design and Verify (DMADV)
