@@ -14,3 +14,6 @@
 * There are 5 phases in a Six Sigma project improving a process that already exists: Define, Measure, Analyse, Improve, Control (DMAIC)
 * There are 6 phases in a new process: Define, Measure, Analyse, Design and Verify (DMADV)
 * Plan Do Check Act (PDCA) cycle - you recognise there is a need for improvement, make a plan, do it and test it, check it and improve as needed - it's an ongoing cycle.
+
+## Overview of code files
+* Measures of variability
