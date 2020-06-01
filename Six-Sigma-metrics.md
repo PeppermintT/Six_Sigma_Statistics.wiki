@@ -51,4 +51,27 @@ FTY
 * 85/95 =0.89 = FTY for process B
 * 80/85 = 0.94 = FTY for process C
 
-The overall FTY is 0.95*0.89*0.94 = 0.79
+The overall FTY is 0.95 * 0.89 * 0.94 = 0.79
+
+## Rolled Throughput Yield (RTY)
+
+The RTY is similar to the First Time Yield (FTY), however it takes account of rework needed.
+
+Formula:
+(number of units entering process - (scrap + rework))/number of units entering process
+
+Example:
+ - 100 units enter process A, 5 scrapped, 5 reworked. 95 produced
+ -95 units enter process B, 10 scrapped, 5 reworked. 85 produced
+ - 85 units enter process C, 5 scrapped, 15 reworked. 80 produced
+
+RTY calc:
+
+100 -(5+5) = 90, 90/100 is 0.9 RTY for A
+95 - (10+5) = 80, 80/95 = 0.84 RYT for B
+85 - (5+15) = 65, 65/85 = 0.76 for RTY for C
+
+
+0.9 * 0.84 * 0.76 = 0.574
+
+Total process RTY is 0.574. A low RTY indicates waste in process in the form of rework.
