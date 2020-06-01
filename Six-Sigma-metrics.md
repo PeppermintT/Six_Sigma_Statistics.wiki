@@ -42,13 +42,13 @@ Formula:
 number of good units produced/number of units entering the process
 
 Often there are multiple processes:
-Process A - 100 units enter, 95 exist
-Process B - 95 units enter and 85 good units exits
-Process C - 85 units enter and 80 good exit.
+* Process A - 100 units enter, 95 exist
+* Process B - 95 units enter and 85 good units exits
+* Process C - 85 units enter and 80 good exit.
 
 FTY
-95/100 = 0.95 =  FTY for process A
-85/95 =0.89 = FTY for process B
-80/85 = 0.94 = FTY for process C
+* 95/100 = 0.95 =  FTY for process A
+* 85/95 =0.89 = FTY for process B
+* 80/85 = 0.94 = FTY for process C
 
 The overall FTY is 0.95*0.89*0.94 = 0.79
