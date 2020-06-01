@@ -1,6 +1,6 @@
 ## This Wiki summarises key six sigma metrics
 
-* Defects per million opportunitiesl
+* Defects per million opportunities
 * Defects per unit
 * First time yields
 * Rolled throughput yield
@@ -61,15 +61,15 @@ Formula:
 (number of units entering process - (scrap + rework))/number of units entering process
 
 Example:
- - 100 units enter process A, 5 scrapped, 5 reworked. 95 produced
- -95 units enter process B, 10 scrapped, 5 reworked. 85 produced
- - 85 units enter process C, 5 scrapped, 15 reworked. 80 produced
+*  100 units enter process A, 5 scrapped, 5 reworked. 95 produced
+*  95 units enter process B, 10 scrapped, 5 reworked. 85 produced
+*  85 units enter process C, 5 scrapped, 15 reworked. 80 produced
 
 RTY calc:
 
-100 -(5+5) = 90, 90/100 is 0.9 RTY for A
-95 - (10+5) = 80, 80/95 = 0.84 RYT for B
-85 - (5+15) = 65, 65/85 = 0.76 for RTY for C
+* 100 -(5+5) = 90, 90/100 is 0.9 RTY for A
+* 95 - (10+5) = 80, 80/95 = 0.84 RYT for B
+* 85 - (5+15) = 65, 65/85 = 0.76 for RTY for C
 
 
 0.9 * 0.84 * 0.76 = 0.574
